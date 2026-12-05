@@ -13,7 +13,7 @@
 # contents across the whole history:
 #   - the author's e-mail       -> the GitHub account's noreply address;
 #   - the Gitea server address  -> gitea.local;
-#   - the full name / surname   -> the nick ALEXalesha (plus git config publish.privateExtra);
+#   - the full name / surname   -> the nick MechtaFork (plus git config publish.privateExtra);
 #   - the local projects folder -> C:\Projects;
 #   - Steam user ids and ETS2 profile folder names from this PC -> 0;
 #   - the personal path         -> Users\you (git config publish.privatePath, a folder like
@@ -34,7 +34,7 @@
 set -euo pipefail
 
 export PATH="$PATH:/c/Program Files/GitHub CLI"
-REPO=ALEXalesha/ETS2Mods
+REPO=MechtaFork/ETS2Mods
 PUBLIC_EMAIL=203467574+MechtaFork@users.noreply.github.com
 PUBLIC_NAME=MechtaFork
 TAG="${1:-}"
